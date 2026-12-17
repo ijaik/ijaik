@@ -49,7 +49,11 @@ Focused on continuous growth
 <br/>
 03 / GitHub Activity
 <div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ijaik&show_icons=true&hide_border=true&bg_color=252422&title_color=eb5e28&text_color=fffcf2&icon_color=eb5e28&ring_color=eb5e28&rank_icon=github&include_all_commits=true" alt="Jai's GitHub statistics"/>
+<img
+  width="49%"
+  src="https://github-readme-stats.vercel.app/api?username=ijaik&show_icons=true&hide_border=true&bg_color=252422&title_color=eb5e28&text_color=fffcf2&icon_color=eb5e28&ring_color=eb5e28&rank_icon=github"
+  alt="Jai's GitHub statistics"
+/>
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ijaik&layout=compact&hide_border=true&bg_color=252422&title_color=eb5e28&text_color=fffcf2&langs_count=6" alt="Most used programming languages"/>
 <br/><br/>
 <img width="85%" src="https://streak-stats.demolab.com?user=ijaik&hide_border=true&background=252422&ring=eb5e28&fire=eb5e28&currStreakLabel=eb5e28&sideLabels=ccc5b9&currStreakNum=fffcf2&sideNums=fffcf2&dates=ccc5b9" alt="GitHub contribution streak"/>
